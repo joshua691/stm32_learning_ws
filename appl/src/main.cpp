@@ -78,11 +78,11 @@ int main(void)
       while (!(ADC1->SR & ADC_SR_EOC)) {}
 
       const uint16_t raw = static_cast<uint16_t>(ADC1->DR);
-      SSD1306_WriteInt(raw, 2);
+      SSD1306_WriteString("Temperature: ", 1);
 
       const float temp = (static_cast<float>(raw) - static_cast<float>(cal30)) * slope + 30.0f;
       SSD1306_SetCursor(0, 20);
-      SSD1306_WriteFloat(temp, 4, 2);
+      SSD1306_WriteFloat(celciusToFaren(temp), 4, 2);
 
       SSD1306_Update();
       HAL_Delay(200);
@@ -181,7 +181,9 @@ static void MX_GPIO_Init(void)
 }
 
 /* USER CODE BEGIN 4 */
-
+float celciusToFaren(float temp_c) {
+  return temp_c*9/5 + 32.0f;
+}
 /* USER CODE END 4 */
 
 /**
