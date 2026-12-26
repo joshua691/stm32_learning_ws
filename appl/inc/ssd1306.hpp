@@ -1,5 +1,4 @@
-#ifndef SSD1306_H
-#define SSD1306_H
+#pragma once
 
 #include "main.hpp"
 
@@ -15,5 +14,3 @@ void SSD1306_WriteChar(char c, uint8_t scale);
 void SSD1306_WriteString(const char *s, uint8_t scale);
 void SSD1306_WriteInt(int32_t value, uint8_t scale);
 void SSD1306_WriteFloat(float value, uint8_t decimals, uint8_t scale);
-
-#endif

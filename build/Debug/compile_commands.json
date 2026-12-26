@@ -91,6 +91,18 @@
 },
 {
   "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
   "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c",
   "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c",
   "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj"
