@@ -1,0 +1,25 @@
+# ninja log v5
+0	105	1795251472995356023	CMakeFiles/nucleo_f411re.dir/platform/stm32f4xx_hal_msp.cpp.obj	4eb9c30a10366e79
+12	317	1795249012043725122	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj	745a00531676799a
+7	316	1795249012043725122	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj	1cefee2a8b5e789d
+3	304	1795249012031725837	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj	b16f5a45dbb91395
+17	302	1795249122321151613	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj	bf449e0b62a22d01
+105	245	1795251473139351596	nucleo_f411re.elf	28b9f2f56b9b18e1
+16	318	1795249122341150421	CMakeFiles/nucleo_f411re.dir/platform/stm32f4xx_it.c.obj	1984ea77c6e6a9ab
+18	334	1795249122357149467	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj	2c29eaf36812c58e
+19	318	1795249122337150659	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj	db6f6bf497845931
+1	284	1795249012011727028	CMakeFiles/nucleo_f411re.dir/platform/system_stm32f4xx.c.obj	86a2fc49bfbcff7f
+25	319	1795249122341150421	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj	934132a24884d71c
+1	180	1795251442724284940	CMakeFiles/nucleo_f411re.dir/appl/src/main.cpp.obj	1879744a7bafa55
+1	178	1795251442720285063	CMakeFiles/nucleo_f411re.dir/platform/stm32f4xx_it.cpp.obj	d7cd45d44f29900f
+7	354	1795249012079722977	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj	a6997c9fb7e0d581
+6	341	1795249012067723692	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj	53990d01c1104274
+3	324	1795249012051724645	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj	df83859c4d9a80c2
+346	514	1795249122533138979	nucleo_f411re	5e6a5b226f9fff8a
+13	329	1795249122353149705	CMakeFiles/nucleo_f411re.dir/appl/src/main.c.obj	969fc365203dbfa3
+16	328	1795249122353149705	CMakeFiles/nucleo_f411re.dir/platform/stm32f4xx_hal_msp.c.obj	5825fa36cbc08e72
+17	345	1795249122369148752	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj	b1648ff3d026fd5a
+0	186	1798244019701070845	build.ninja	c57ddc5cef09213c
+22	346	1795249122369148752	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj	3c5593acddc25a4
+18	335	1795249122361149229	CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj	759d3566d8f48d18
+2	11	1795249011740186901	CMakeFiles/nucleo_f411re.dir/platform/startup_stm32f411retx.s.obj	ab02fe500e0b5157

@@ -1,0 +1,3 @@
+/home/joshua691/stm32_ws/build/Debug/CMakeFiles/nucleo_f411re.dir
+/home/joshua691/stm32_ws/build/Debug/CMakeFiles/edit_cache.dir
+/home/joshua691/stm32_ws/build/Debug/CMakeFiles/rebuild_cache.dir

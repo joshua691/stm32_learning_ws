@@ -1,0 +1,116 @@
+[
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-g++ -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -fno-exceptions -fno-rtti -g -std=c++17 -Wall -Wextra -Og -g3 -fno-threadsafe-statics -o CMakeFiles/nucleo_f411re.dir/appl/src/main.cpp.obj -c /home/joshua691/stm32_ws/appl/src/main.cpp",
+  "file": "/home/joshua691/stm32_ws/appl/src/main.cpp",
+  "output": "CMakeFiles/nucleo_f411re.dir/appl/src/main.cpp.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-g++ -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -fno-exceptions -fno-rtti -g -std=c++17 -Wall -Wextra -Og -g3 -fno-threadsafe-statics -o CMakeFiles/nucleo_f411re.dir/appl/src/ssd1306.cpp.obj -c /home/joshua691/stm32_ws/appl/src/ssd1306.cpp",
+  "file": "/home/joshua691/stm32_ws/appl/src/ssd1306.cpp",
+  "output": "CMakeFiles/nucleo_f411re.dir/appl/src/ssd1306.cpp.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-g++ -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -fno-exceptions -fno-rtti -g -std=c++17 -Wall -Wextra -Og -g3 -fno-threadsafe-statics -o CMakeFiles/nucleo_f411re.dir/platform/stm32f4xx_it.cpp.obj -c /home/joshua691/stm32_ws/platform/stm32f4xx_it.cpp",
+  "file": "/home/joshua691/stm32_ws/platform/stm32f4xx_it.cpp",
+  "output": "CMakeFiles/nucleo_f411re.dir/platform/stm32f4xx_it.cpp.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-g++ -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -fno-exceptions -fno-rtti -g -std=c++17 -Wall -Wextra -Og -g3 -fno-threadsafe-statics -o CMakeFiles/nucleo_f411re.dir/platform/stm32f4xx_hal_msp.cpp.obj -c /home/joshua691/stm32_ws/platform/stm32f4xx_hal_msp.cpp",
+  "file": "/home/joshua691/stm32_ws/platform/stm32f4xx_hal_msp.cpp",
+  "output": "CMakeFiles/nucleo_f411re.dir/platform/stm32f4xx_hal_msp.cpp.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/platform/system_stm32f4xx.c.obj -c /home/joshua691/stm32_ws/platform/system_stm32f4xx.c",
+  "file": "/home/joshua691/stm32_ws/platform/system_stm32f4xx.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/platform/system_stm32f4xx.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/platform/startup_stm32f411retx.s.obj -c /home/joshua691/stm32_ws/platform/startup_stm32f411retx.s",
+  "file": "/home/joshua691/stm32_ws/platform/startup_stm32f411retx.s",
+  "output": "CMakeFiles/nucleo_f411re.dir/platform/startup_stm32f411retx.s.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj"
+},
+{
+  "directory": "/home/joshua691/stm32_ws/build/Debug",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/joshua691/stm32_ws/appl/inc -I/home/joshua691/stm32_ws/platform -I/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Inc -I/home/joshua691/stm32_ws/drivers/CMSIS/Include -I/home/joshua691/stm32_ws/drivers/CMSIS/Device/ST/STM32F4xx/Include -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -g -std=gnu11 -Wall -Wextra -Og -g3 -o CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj -c /home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c",
+  "file": "/home/joshua691/stm32_ws/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c",
+  "output": "CMakeFiles/nucleo_f411re.dir/drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj"
+}
+]
